@@ -12,7 +12,7 @@ import { dirname } from "node:path";
 
 // The entry itself: one line, argued on flavor logic, with a punchline.
 const ENTRY_LINE: string =
-  "Pickles in the milkshake: salt is the spine sugar leans on, and your favorite salted caramel already knew it—you don't hate the combo, you just gentrified it.";
+  "My milkshake has a pickle because every cheese board pairs cornichons with brie: brine cuts the fat, fat rounds the acid—same duet, colder stage. You just pay $24 to call it charcuterie.";
 
 // Hard rules from the bounty brief.
 const MAX_CHARS: number = 200; // "under 200 characters" — strict upper bound
